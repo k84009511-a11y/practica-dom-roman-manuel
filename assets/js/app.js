@@ -1,3 +1,4 @@
+// personajes para hacer las cards
 const personajes = [
 { id: 1, nombre: "A-Bomb", imagen:"https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/1-a-bomb.jpg" },
 { id: 2, nombre: "Abe Sapien", imagen:"https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/2-abe-sapien.jpg" },
@@ -5,3 +6,18 @@ const personajes = [
 { id: 4, nombre: "Abomination", imagen:"https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/4-abomination.jpg" },
 { id: 5, nombre: "Abraxas", imagen:"https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/5-abraxas.jpg"},
 ];
+
+// defino una variable para el contenedor de mis cartas y la traigo a mi archivo js
+const contenedorCards = document.getElementById('contenedor-cards')
+    // vaciamos el contenedor
+    contenedorCards.innerHTML = ""
+
+// creo una funcion para renderizar las cartas
+function renderizarCards(lista){
+    lista.array.forEach(personaje => {
+        const {id, nombre, imagen} = personaje
+        
+        const cardIndex
+
+    });
+}
