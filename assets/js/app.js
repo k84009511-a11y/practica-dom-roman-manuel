@@ -9,15 +9,32 @@ const personajes = [
 
 // defino una variable para el contenedor de mis cartas y la traigo a mi archivo js
 const contenedorCards = document.getElementById('contenedor-cards')
-    // vaciamos el contenedor
-    contenedorCards.innerHTML = ""
+
 
 // creo una funcion para renderizar las cartas
 function renderizarCards(lista){
-    lista.array.forEach(personaje => {
-        const {id, nombre, imagen} = personaje
-        
-        const cardIndex
+    
+    // vaciamos el contenedor
+    contenedorCards.innerHTML = ""
+    
+    lista.forEach(personajes => {
+        const {id, nombre, imagen} = personajes
 
+        const cardHTML = `
+            <div class="col">
+                <div class="card h-100 shadow-sm card-hover">
+                    <img src="${imagen}" class="card-img-top" alt="${nombre}">
+                    <div class="card-body d-flex flex-column justify-content-between text-center">
+                        <h5 class="card-title">${nombre}</h5>
+                        <button class="btn btn-danger mt-2 btn-eliminar" data-id="${id}">Eliminar</button>
+                    </div>
+                </div>
+            </div>
+        `;
+        contenedorCards.innerHTML += cardHTML;
     });
 }
+
+document.addEventListener('DOMContentLoaded', () => {
+    renderizarCards(personajes);
+});
