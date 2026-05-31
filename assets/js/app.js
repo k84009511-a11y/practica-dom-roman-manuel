@@ -21,7 +21,7 @@ function renderizarCards(lista){
         const {id, nombre, imagen} = personajes
 
         const cardHTML = `
-            <div class="col">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
                 <div class="card h-100 shadow-sm card-hover">
                     <img src="${imagen}" class="card-img-top" alt="${nombre}">
                     <div class="card-body d-flex flex-column justify-content-between text-center">
