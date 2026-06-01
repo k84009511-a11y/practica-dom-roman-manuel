@@ -51,3 +51,29 @@ contenedorCards.addEventListener("click", (e) =>{
 document.addEventListener('DOMContentLoaded', () => {
     renderizarCards(personajes);
 });
+
+
+rowContainer.addEventListener("click", (e) => {
+
+})
+
+
+formulario.addEventListener("submit", (e) => {
+    e.preventDefault()
+    
+    
+    const valorNombre = formulario.nombre.value;
+    const valorImagen = formulario.imagen.value;
+    
+    const nuevoObjeto = {
+
+        id : Date.now(),
+        nombre : valorNombre,
+        imagen : valorImagen,
+}
+
+    personajes.push(nuevoObjeto);
+        console.log(nuevoObjeto);
+        renderizarCards(personajes);
+        formulario.reset()
+})
