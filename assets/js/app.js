@@ -39,6 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderizarCards(personajes);
 });
 
+
 rowContainer.addEventListener("click", (e) => {
 
 })
@@ -57,5 +58,9 @@ formulario.addEventListener("submit", (e) => {
         nombre : valorNombre,
         imagen : valorImagen,
 }
-        console.log(nuevoObjeto)
+
+    personajes.push(nuevoObjeto);
+        console.log(nuevoObjeto);
+        renderizarCards(personajes);
+        formulario.reset()
 })
