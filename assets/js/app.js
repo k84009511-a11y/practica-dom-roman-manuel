@@ -21,15 +21,14 @@ function renderizarCards(lista){
         const {id, nombre, imagen} = personajes
 
         const cardHTML = `
-            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
-                <div class="card h-100 shadow-sm card-hover">
-                    <img src="${imagen}" class="card-img-top" alt="${nombre}">
-                    <div class="card-body d-flex flex-column justify-content-between text-center">
-                        <h5 class="card-title">${nombre}</h5>
-                        <button class="btn btn-danger mt-2 btn-eliminar" data-id="${id}">Eliminar</button>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                    <div class="card shadow-sm card-hover border-dark m-1">
+                        <img src="${imagen}" class="card-img-top" alt="${nombre}">
+                        <div class="card-body d-flex flex-column justify-content-between text-center bg-dark">
+                        <h5 class="card-title text-danger">${nombre}</h5>
+                        <button class="btn btn-danger btn-eliminar" data-id="${id}">Eliminar</button>
                     </div>
                 </div>
-            </div>
         `;
         contenedorCards.innerHTML += cardHTML;
     });
@@ -53,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
-rowContainer.addEventListener("click", (e) => {
+contenedorformulario.addEventListener("click", (e) => {
 
 })
 
