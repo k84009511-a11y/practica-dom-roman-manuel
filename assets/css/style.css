@@ -1,0 +1,63 @@
+body{
+    background-image:url(../imagenes/superheroefondo.jpg);     
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+/* cartas */
+#contenedor-cards{
+    justify-content: left;
+    height: 725px;
+    width: 800px;
+}
+
+/* el main */
+#principal{
+display: flex;
+    flex-direction: row; 
+    justify-content: center;
+    gap: 20px;  
+}
+
+
+
+/* Agregar personajes */
+#formulario{
+    background-color: rgb(220,53,69);
+    width: 800px;
+    border-radius: 2px;
+    border: solid 2px black;
+    padding: 5px;
+}
+input{
+    border-radius: 10px;
+    background-color: black;
+    border: solid 2px rgb(80,74,74);
+    color: rgb(247,143,63);
+    width: 250px;
+    height: 35px;
+    
+}
+button {
+    color: rgb(247,143,63);
+    background-color: black;
+    border-radius: 5px;
+    border: solid 2px rgb(80,74,74);
+}
+
+h1{ 
+    text-align: center;
+    padding-bottom: 5px;
+    font-variant: small-caps;
+    color: white !important;
+}
+aside{
+    text-align: center;
+}
+#filtro-nombre{
+    background-color: black;
+    border: solid 2px rgb(80, 74, 74);
+    color: rgb(247,143,63);
+}
