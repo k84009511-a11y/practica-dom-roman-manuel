@@ -76,3 +76,21 @@ formulario.addEventListener("submit", (e) => {
         renderizarCards(personajes);
         formulario.reset()
 })
+
+const inputFiltro = document.getElementById('filtro-nombre');
+
+
+inputFiltro.addEventListener('input', (e) => {
+    
+
+    const textoBusqueda = e.target.value.toLowerCase().trim();
+
+
+    const personajesFiltrados = personajes.filter(personaje => {
+
+        return personaje.nombre.toLowerCase().includes(textoBusqueda);
+    });
+
+
+    renderizarCards(personajesFiltrados);
+});
