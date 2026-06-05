@@ -35,6 +35,19 @@ function renderizarCards(lista){
     });
 }
 
+contenedorCards.addEventListener("click", (e) =>{
+
+    if(e.target.classList.contains('btn-eliminar')){
+        const eliminar = Number(e.target.dataset.id);
+        const indicePersonaje = personajes.findIndex(personaje => personaje.id === eliminar)
+        if (indicePersonaje !== -1){
+            personajes.splice(indicePersonaje, 1);
+        }
+        renderizarCards(personajes);
+    }
+
+})
+
 document.addEventListener('DOMContentLoaded', () => {
     renderizarCards(personajes);
 });
